@@ -30,7 +30,7 @@ Aggregations (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`), `GROUP BY`, `HAVING`, `CASE 
 | 5 | Largest single minute: 69,172,450 at the 21,650 CE, 15:00 on expiry day (a genuine spike, neighbouring minutes are also very high). |
 | 6 | On expiry day the index traded in its narrowest range of the four days (about 90 points), and the most-traded strikes were close to the index level. |
 
-Full tables are in [`results/RESULTS.md`](results/RESULTS.md).
+Full tables are in [RESULTS.md](RESULTS.md).
 
 ## Data-quality work
 - No NULLs in datetime, close, volume or OI.
