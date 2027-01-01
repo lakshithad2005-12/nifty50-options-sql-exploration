@@ -61,8 +61,8 @@ nifty50-options-sql-exploration/
 └── docs/SQL_CONCEPTS.md
 ```
 
-The SQL ideas used (JOIN, CTE, RANK, LAG) are explained in plain words in [`docs/SQL_CONCEPTS.md`](docs/SQL_CONCEPTS.md).
-
+The SQL ideas used (JOIN, CTE, RANK, LAG) are explained in plain words in 
+[SQL_CONCEPTS.md](SQL_CONCEPTS.md)
 ## How to reproduce
 1. Download the dataset from Kaggle and extract the 2024 options file and the spot file.
 2. Run `scripts/extract_expiry.py` (expect `53991`).
